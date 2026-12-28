@@ -1,54 +1,89 @@
-<h1 align="center">Hi! i’m Crizzz</h1>
+<p align="center">
+  <a href="https://whoscrizzz.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://whoscrizzz.com/assets/whoscrizzz/whoscrizzz-imagotipo-horizontal-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://whoscrizzz.com/assets/whoscrizzz/whoscrizzz-imagotipo-horizontal-light.svg" />
+      <img alt="WHOSCRIZZZ®" src="https://whoscrizzz.com/assets/whoscrizzz/whoscrizzz-imagotipo-horizontal-light.svg" width="340" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <strong>DISEÑADOR GRÁFICO · CRIZZZ STUDIO</strong><br />
+  Logotipos, identidad visual, manuales de marca y ejecución web desde Guadalajara, México.
+</p>
+
+<p align="center">
+  <a href="https://whoscrizzz.com">Sitio web</a> ·
+  <a href="https://whoscrizzz.com/portafolio/">Portafolio</a> ·
+  <a href="https://behance.net/whoscrizzz">Behance</a> ·
+  <a href="https://www.linkedin.com/in/cristofer-sanchez-whoscrizzz/">LinkedIn</a> ·
+  <a href="mailto:contacto@whoscrizzz.com">contacto@whoscrizzz.com</a>
+</p>
 
 ---
 
-### Un poco sobre mí
+### Sobre mí
 
-Estoy en un camino poco común: estudio **diseño gráfico** y **desarrollo de software** y en lugar de verlos como dos mundos separados, trato de que se complementen. Me gusta pensar tanto en cómo se ve algo como en cómo funciona por dentro.
+Soy **Cristofer Sánchez**, diseñador gráfico enfocado en construir marcas claras, legibles y consistentes desde el concepto hasta su aplicación digital. También desarrollo la web cuando el proyecto lo pide: el criterio visual manda y el código respalda la ejecución.
 
-Aquí vas a encontrar proyectos donde mezclo ambos lados: piezas visuales, interfaces, y código.
+> *«El diseño puede ser arte. El diseño puede ser estética. El diseño es tan simple, por eso es tan complicado.»* — **Paul Rand**
 
 ---
 
-### Proyectos destacados
+### Proyectos seleccionados
 
 <table>
   <tr>
-    <td width="50%">
-      <h4>🔹 BILLZZZ</h4>
-      <p>Drescripción: App Web para mobile y escritorio, tus pagos pendientes mucho mas faciles de registrar, sumatoria de gastos, personalización total y facil de entender.</p>
-      <a href="https://billzzz.whoscrizzz.com">Billzzz</a>
+    <td width="50%" valign="top">
+      <h4>01 · WHOSCRIZZZ®</h4>
+      <p><strong>Sistema de marca y portafolio web.</strong> Identidad construida desde cero: logotipo, isotipo C+Z, 18 variantes vectoriales con compensación óptica <code>+7.5 %</code> en claro y sitio en HTML, CSS, JavaScript, WebGL y Cloudflare Workers.</p>
+      <p>
+        <a href="https://whoscrizzz.com">whoscrizzz.com ↗</a> ·
+        <a href="https://whoscrizzz.com/perfil/">Ver caso y variantes ↗</a>
+      </p>
     </td>
-    <td width="50%">
-      <h4>🔹 Sitio Web · Portafolio</h4>
-      <p>Descripción: Langing page a mi marca personal WHOSCRIZZZ®, Servicios de Diseño Grafico y Desarrollo de Software, Mi trabajo desglozado en proyectos y en busqueda de nuevos, visitala y conoce más de mi.</p>
-      <a href="https://whoscrizzz.com">WHOSCRIZZZ®</a> · <p> Sitio web </p>
+    <td width="50%" valign="top">
+      <h4>02 · Crizzz One</h4>
+      <p><strong>Aplicación web personal · Acceso privado.</strong> Producto propio de diseño e interfaz que reúne finanzas, notas y pendientes diarios en un solo lugar, con jerarquía limpia y lectura directa.</p>
+      <p>
+        <a href="https://whoscrizzz.com/portafolio/#proyecto-crizzz-one">Ver en portafolio ↗</a> ·
+        <a href="https://vault.whoscrizzz.com">App privada ↗</a>
+      </p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Con qué trabajo
+### Herramientas
 
 **Diseño**
 
-<img src="https://img.shields.io/badge/-Illustrator-FF9A00?style=flat&logo=adobeillustrator&logoColor=white" />
-<img src="https://img.shields.io/badge/-Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-121212?style=flat-square&logo=adobeillustrator&logoColor=F4F1EA" alt="Adobe Illustrator" />
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-121212?style=flat-square&logo=adobephotoshop&logoColor=F4F1EA" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Adobe%20Express-121212?style=flat-square&logo=adobe&logoColor=F4F1EA" alt="Adobe Express" />
+</p>
 
-**Desarrollo**
+**Web y ejecución**
 
-<img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/HTML5-245985?style=flat-square&logo=html5&logoColor=F4F1EA" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-245985?style=flat-square&logo=css&logoColor=F4F1EA" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-245985?style=flat-square&logo=javascript&logoColor=F4F1EA" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers-245985?style=flat-square&logo=cloudflareworkers&logoColor=F4F1EA" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Git-245985?style=flat-square&logo=git&logoColor=F4F1EA" alt="Git" />
+</p>
 
 ---
 
-### 🌐 Encuéntrame en
+### Contacto
 
 <p>
-  <a href="https://whoscrizzz.com/">🌐 Website</a> ·
-  <a href="https://www.linkedin.com/in/cristofer-sanchez-whoscrizzz/">💼 LinkedIn</a> ·
-  <a href="mailto:contacto@whoscrizzz.com">✉️ Correo</a>
+  <a href="https://whoscrizzz.com/#contacto">Formulario de contacto</a> ·
+  <a href="https://behance.net/whoscrizzz">Behance</a> ·
+  <a href="https://www.linkedin.com/in/cristofer-sanchez-whoscrizzz/">LinkedIn</a> ·
+  <a href="https://instagram.com/whoscrizzz">Instagram</a> ·
+  <a href="https://x.com/whoscrizzz">X</a>
 </p>
