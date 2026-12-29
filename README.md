@@ -16,7 +16,6 @@
 <p align="center">
   <a href="https://whoscrizzz.com">Sitio web</a> ·
   <a href="https://whoscrizzz.com/portafolio/">Portafolio</a> ·
-  <a href="https://behance.net/whoscrizzz">Behance</a> ·
   <a href="https://www.linkedin.com/in/cristofer-sanchez-whoscrizzz/">LinkedIn</a> ·
   <a href="mailto:contacto@whoscrizzz.com">contacto@whoscrizzz.com</a>
 </p>
@@ -48,7 +47,7 @@ Soy **Cristofer Sánchez**, diseñador gráfico enfocado en construir marcas cla
       <p><strong>Aplicación web personal · Acceso privado.</strong> Producto propio de diseño e interfaz que reúne finanzas, notas y pendientes diarios en un solo lugar, con jerarquía limpia y lectura directa.</p>
       <p>
         <a href="https://whoscrizzz.com/portafolio/#proyecto-crizzz-one">Ver en portafolio ↗</a> ·
-        <a href="https://vault.whoscrizzz.com">App privada ↗</a>
+        <a hrerf="https://proximamente.com ">Demo de la APP(Nada se guarda, re elimina todo al reinciar) ↗</a>
       </p>
     </td>
   </tr>
