@@ -62,7 +62,6 @@ Soy **Cristofer Sánchez**, diseñador gráfico enfocado en construir marcas cla
 <p>
   <img src="https://img.shields.io/badge/Adobe%20Illustrator-121212?style=flat-square&logo=adobeillustrator&logoColor=F4F1EA" alt="Adobe Illustrator" />
   <img src="https://img.shields.io/badge/Adobe%20Photoshop-121212?style=flat-square&logo=adobephotoshop&logoColor=F4F1EA" alt="Adobe Photoshop" />
-  <img src="https://img.shields.io/badge/Adobe%20Express-121212?style=flat-square&logo=adobe&logoColor=F4F1EA" alt="Adobe Express" />
 </p>
 
 **Web y ejecución**
