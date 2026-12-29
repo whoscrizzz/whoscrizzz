@@ -80,7 +80,6 @@ Soy **Cristofer Sánchez**, diseñador gráfico enfocado en construir marcas cla
 
 <p>
   <a href="https://whoscrizzz.com/#contacto">Formulario de contacto</a> ·
-  <a href="https://behance.net/whoscrizzz">Behance</a> ·
   <a href="https://www.linkedin.com/in/cristofer-sanchez-whoscrizzz/">LinkedIn</a> ·
   <a href="https://instagram.com/whoscrizzz">Instagram</a> ·
   <a href="https://x.com/whoscrizzz">X</a>
